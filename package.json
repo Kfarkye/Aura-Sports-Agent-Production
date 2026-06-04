@@ -1,0 +1,15 @@
+{
+  "name": "aura-sports-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "agent.ts",
+  "description": "Sports agent — live scoreboard intelligence via ESPN API.",
+  "dependencies": {
+    "@google/adk": "^1.1.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@google/adk-devtools": "^1.1.0"
+  }
+}
